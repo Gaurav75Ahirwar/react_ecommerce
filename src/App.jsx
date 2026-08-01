@@ -1,8 +1,14 @@
+import { Routes } from "react-router";
 import { HomePage } from "./pages/HomePage";
 import "./App.css";
 
 function App() {
-  return <HomePage />;
+  return (
+    <Routes>
+      <Route index element={<HomePage />} />
+      <Route path="checkout" element={<div>Text Cheackout Page</div>} />
+    </Routes>
+  );
 }
 
 export default App;
