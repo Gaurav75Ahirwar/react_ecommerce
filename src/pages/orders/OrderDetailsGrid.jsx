@@ -1,7 +1,7 @@
 import axios from "axios";
 import dayjs from "dayjs";
 import { Fragment } from "react";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 import BuyAgainIcon from "../../assets/images/icons/buy-again.png";
 
 export function OrderDetailsGrid({ order, loadCart }) {
